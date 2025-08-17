@@ -1,5 +1,15 @@
 Checker es un proyecto desarrollado en Java cuyo objetivo es proporcionar una herramienta eficiente para la validación y verificación de datos o procesos. Este README describe la estructura, funcionalidades principales y cómo comenzar a utilizar el proyecto.
 
+## Índice
+
+- [Instalación](Instalación.md)
+- [Guía rápida](Guía-rápida.md)
+- [Conceptos clave](Conceptos-clave.md)
+- [Uso detallado](Uso-detallado.md)
+- [Casos de ejemplo](Casos-de-ejemplo.md)
+- [FAQ / Preguntas frecuentes](FAQ---Preguntas-frecuentes.md)
+
+
 ## Características
 
 - Validación de datos configurable.
