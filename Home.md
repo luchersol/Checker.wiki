@@ -19,5 +19,5 @@ Checker es un proyecto desarrollado en Java cuyo objetivo es proporcionar una he
 
 ## Requisitos
 
-- Java 8 o superior
+- Java 9 o superior
 - Maven o Gradle (según el gestor de dependencias utilizado)
